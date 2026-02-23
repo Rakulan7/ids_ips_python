@@ -1,0 +1,20 @@
+[project]
+name = "tp1"
+version = "0.1.0"
+description = ""
+authors = [
+    {name = "Rakulan SIVATHASAN",email = "s.rakulan04@gmail.com"}
+]
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "pytest (>=9.0.2,<10.0.0)",
+    "pre-commit (>=4.5.1,<5.0.0)"
+]
+
+[tool.poetry]
+packages = [{include = "tp1", from = "src"}]
+
+[build-system]
+requires = ["poetry-core>=2.0.0,<3.0.0"]
+build-backend = "poetry.core.masonry.api"
